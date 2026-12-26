@@ -1,0 +1,198 @@
+{
+ "brand": {
+  "gold": {
+   "$type": "color",
+   "$value": "#C8A96E",
+   "$description": "Soul&Gold primary brand color"
+  },
+  "gold-light": {
+   "$type": "color",
+   "$value": "#E8D5B0",
+   "$description": "Soul&Gold light gold variant"
+  },
+  "gold-dark": {
+   "$type": "color",
+   "$value": "#A68B5B",
+   "$description": "Soul&Gold dark gold variant"
+  },
+  "gold-hover": {
+   "$type": "color",
+   "$value": "#B8994E",
+   "$description": "Soul&Gold gold hover state"
+  }
+ },
+ "base": {
+  "bone": {
+   "$type": "color",
+   "$value": "#FAF8F5",
+   "$description": "Bone white base color"
+  },
+  "white": {
+   "$type": "color",
+   "$value": "#FFFFFF",
+   "$description": "Pure white"
+  }
+ },
+ "neutral": {
+  "beige": {
+   "$type": "color",
+   "$value": "#F0E8DD",
+   "$description": "Neutral beige"
+  },
+  "sand": {
+   "$type": "color",
+   "$value": "#E5D9CA",
+   "$description": "Neutral sand"
+  },
+  "kraft": {
+   "$type": "color",
+   "$value": "#C4A882",
+   "$description": "Neutral kraft"
+  },
+  "kraft-dark": {
+   "$type": "color",
+   "$value": "#A38B6A",
+   "$description": "Dark kraft variant"
+  }
+ },
+ "text": {
+  "black": {
+   "$type": "color",
+   "$value": "#1A1A1A",
+   "$description": "Primary black for text"
+  },
+  "primary": {
+   "$type": "color",
+   "$value": "#1A1A1A",
+   "$description": "Primary text color"
+  },
+  "secondary": {
+   "$type": "color",
+   "$value": "#5C564E",
+   "$description": "Secondary text color"
+  },
+  "muted": {
+   "$type": "color",
+   "$value": "#8C8278",
+   "$description": "Muted text color"
+  }
+ },
+ "surface": {
+  "default": {
+   "$type": "color",
+   "$value": "#FFFDF9",
+   "$description": "Default surface color"
+  },
+  "warm": {
+   "$type": "color",
+   "$value": "#FBF7F0",
+   "$description": "Warm surface variant"
+  }
+ },
+ "border": {
+  "default": {
+   "$type": "color",
+   "$value": "#E8E0D6",
+   "$description": "Default border color"
+  },
+  "light": {
+   "$type": "color",
+   "$value": "#F0EAE2",
+   "$description": "Light border variant"
+  }
+ },
+ "shadow": {
+  "sm": {
+   "$type": "shadow",
+   "$value": {
+    "offsetX": "0px",
+    "offsetY": "1px",
+    "blur": "3px",
+    "spread": "0px",
+    "color": "rgba(26, 26, 26, 0.04)"
+   },
+   "$description": "Small shadow"
+  },
+  "md": {
+   "$type": "shadow",
+   "$value": {
+    "offsetX": "0px",
+    "offsetY": "4px",
+    "blur": "12px",
+    "spread": "0px",
+    "color": "rgba(26, 26, 26, 0.06)"
+   },
+   "$description": "Medium shadow"
+  },
+  "lg": {
+   "$type": "shadow",
+   "$value": {
+    "offsetX": "0px",
+    "offsetY": "8px",
+    "blur": "24px",
+    "spread": "0px",
+    "color": "rgba(26, 26, 26, 0.08)"
+   },
+   "$description": "Large shadow"
+  }
+ },
+ "feedback": {
+  "success": {
+   "$type": "color",
+   "$value": "#4A7C59",
+   "$description": "Success state color"
+  },
+  "success-bg": {
+   "$type": "color",
+   "$value": "#EDF5F0",
+   "$description": "Success background color"
+  },
+  "error": {
+   "$type": "color",
+   "$value": "#C0392B",
+   "$description": "Error state color"
+  },
+  "error-bg": {
+   "$type": "color",
+   "$value": "#FDEDED",
+   "$description": "Error background color"
+  },
+  "warning": {
+   "$type": "color",
+   "$value": "#D4A017",
+   "$description": "Warning state color"
+  },
+  "warning-bg": {
+   "$type": "color",
+   "$value": "#FFF8E1",
+   "$description": "Warning background color"
+  },
+  "info": {
+   "$type": "color",
+   "$value": "#5B7FA5",
+   "$description": "Info state color"
+  },
+  "info-bg": {
+   "$type": "color",
+   "$value": "#EEF3F8",
+   "$description": "Info background color"
+  }
+ },
+ "typography": {
+  "font-serif": {
+   "$type": "fontFamily",
+   "$value": "Cormorant Garamond",
+   "$description": "Serif font family for headings"
+  },
+  "font-sans": {
+   "$type": "fontFamily",
+   "$value": "DM Sans",
+   "$description": "Sans-serif font family for body text"
+  },
+  "font-size-base": {
+   "$type": "dimension",
+   "$value": "16px",
+   "$description": "Base font size"
+  }
+ }
+}

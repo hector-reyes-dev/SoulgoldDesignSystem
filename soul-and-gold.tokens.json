@@ -1,0 +1,150 @@
+{
+ "typography": {
+  "fontFamily": {
+   "serif": {
+    "$value": "Cormorant Garamond, Georgia, serif",
+    "$type": "string"
+   },
+   "sans": {
+    "$value": "DM Sans, system-ui, sans-serif",
+    "$type": "string"
+   }
+  },
+  "fontSize": {
+   "base": {
+    "$value": 16,
+    "$type": "number"
+   }
+  }
+ },
+ "color": {
+  "brand": {
+   "gold": {
+    "main": {
+     "$value": "#C8A96E",
+     "$type": "color"
+    },
+    "light": {
+     "$value": "#E8D5B0",
+     "$type": "color"
+    },
+    "dark": {
+     "$value": "#A68B5B",
+     "$type": "color"
+    },
+    "hover": {
+     "$value": "#B8994E",
+     "$type": "color"
+    }
+   }
+  },
+  "neutral": {
+   "bone": {
+    "$value": "#FAF8F5",
+    "$type": "color"
+   },
+   "beige": {
+    "$value": "#F0E8DD",
+    "$type": "color"
+   },
+   "sand": {
+    "$value": "#E5D9CA",
+    "$type": "color"
+   },
+   "kraft": {
+    "main": {
+     "$value": "#C4A882",
+     "$type": "color"
+    },
+    "dark": {
+     "$value": "#A38B6A",
+     "$type": "color"
+    }
+   },
+   "white": {
+    "$value": "#FFFFFF",
+    "$type": "color"
+   }
+  },
+  "text": {
+   "black": {
+    "$value": "#1A1A1A",
+    "$type": "color"
+   },
+   "primary": {
+    "$value": "#1A1A1A",
+    "$type": "color"
+   },
+   "secondary": {
+    "$value": "#5C564E",
+    "$type": "color"
+   },
+   "muted": {
+    "$value": "#8C8278",
+    "$type": "color"
+   }
+  },
+  "surface": {
+   "default": {
+    "$value": "#FFFDF9",
+    "$type": "color"
+   },
+   "warm": {
+    "$value": "#FBF7F0",
+    "$type": "color"
+   }
+  },
+  "border": {
+   "default": {
+    "$value": "#E8E0D6",
+    "$type": "color"
+   },
+   "light": {
+    "$value": "#F0EAE2",
+    "$type": "color"
+   }
+  },
+  "feedback": {
+   "success": {
+    "main": {
+     "$value": "#4A7C59",
+     "$type": "color"
+    },
+    "bg": {
+     "$value": "#EDF5F0",
+     "$type": "color"
+    }
+   },
+   "error": {
+    "main": {
+     "$value": "#C0392B",
+     "$type": "color"
+    },
+    "bg": {
+     "$value": "#FDEDED",
+     "$type": "color"
+    }
+   },
+   "warning": {
+    "main": {
+     "$value": "#D4A017",
+     "$type": "color"
+    },
+    "bg": {
+     "$value": "#FFF8E1",
+     "$type": "color"
+    }
+   },
+   "info": {
+    "main": {
+     "$value": "#5B7FA5",
+     "$type": "color"
+    },
+    "bg": {
+     "$value": "#EEF3F8",
+     "$type": "color"
+    }
+   }
+  }
+ }
+}
