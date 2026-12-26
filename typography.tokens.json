@@ -1,0 +1,12 @@
+{
+ "family": {
+  "serif": {
+   "$value": "Cormorant Garamond, Georgia, serif",
+   "$type": "string"
+  },
+  "sans": {
+   "$value": "DM Sans, system-ui, sans-serif",
+   "$type": "string"
+  }
+ }
+}

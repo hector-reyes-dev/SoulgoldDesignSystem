@@ -1,0 +1,8 @@
+{
+ "fontSize": {
+  "base": {
+   "$value": 16,
+   "$type": "number"
+  }
+ }
+}
